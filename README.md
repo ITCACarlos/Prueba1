@@ -6,6 +6,6 @@
 
 Primera Prueba :)
 
-´´´
+´´´bash
 String prueba;
 ´´´
