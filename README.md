@@ -6,6 +6,6 @@
 
 Primera Prueba :)
 
-````Java
+```Java
 String prueba;
 ```
