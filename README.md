@@ -6,6 +6,6 @@
 
 Primera Prueba :)
 
-´´´bash
+````Java
 String prueba;
-´´´
+```
